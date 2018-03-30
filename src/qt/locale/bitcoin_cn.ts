@@ -347,7 +347,7 @@ This product includes software developed by the OpenSSL Project for use in the O
     <message>
         <location line="+1"/>
         <source>Show the list of addresses for receiving payments</source>
-        <translation><source>显示接收付款的地址清单</ source></translation>
+        <translation>显示接收付款的地址清单</translation>
     </message>
     <message>
         <location line="-7"/>
